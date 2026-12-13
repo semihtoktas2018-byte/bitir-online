@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>bitir.online | Başladığını Bitir.</title>
+<meta name="description" content="Yarım kalan e-ticaret mağazanızı, operasyonunuzu ve dijital projenizi sabit fiyat ve net takvimle tamamlıyoruz.">
+<meta name="theme-color" content="#0A0A0A">
+<style>
+:root{--g:#C6FF00;--g2:#a8d800;--bk:#0A0A0A;--bk2:#111214;--bk3:#17191c;--ln:#26292d;--tx:#F4F4F5;--mu:#A1A1AA;--r:18px;--t:.25s;--max:1180px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bk);color:var(--tx);font-family:Inter,"Helvetica Neue",Helvetica,Arial,system-ui,sans-serif;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+header,main,footer{position:relative;z-index:1}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+:focus-visible{outline:2px solid var(--g);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+section{padding:110px 0;scroll-margin-top:72px;position:relative}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--g);margin-bottom:16px}
+h1,h2,h3{letter-spacing:-.035em;line-height:1.05;font-weight:800}
+h2{font-size:clamp(2rem,4.6vw,3.4rem);margin-bottom:18px;max-width:18ch}
+.lead{color:var(--mu);font-size:1.1rem;max-width:56ch}
+.hl{color:var(--g)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 26px;border-radius:999px;font-weight:700;font-size:.98rem;letter-spacing:-.01em;transition:transform var(--t),box-shadow var(--t),background var(--t),border-color var(--t);white-space:nowrap}
+.btn-p{background:var(--g);color:#0A0A0A}
+.btn-p:hover{transform:translateY(-2px);box-shadow:0 0 0 4px rgba(198,255,0,.16),0 10px 40px rgba(198,255,0,.35)}
+.btn-s{border:1.5px solid #3a3e44;color:var(--tx);background:rgba(255,255,255,.02)}
+.btn-s:hover{border-color:var(--g);color:var(--g);transform:translateY(-2px);box-shadow:0 0 28px rgba(198,255,0,.18)}
+.btn-sm{padding:11px 20px;font-size:.9rem}
+/* NAV */
+header{position:sticky;top:0;z-index:50;background:rgba(10,10,10,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.06)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-weight:800;font-size:1.35rem;letter-spacing:-.045em}
+.logo b{color:var(--g)}
+.links{display:flex;gap:30px;font-size:.93rem;font-weight:500;color:#cfcfd4}
+.links a{position:relative;padding:6px 0;transition:color var(--t)}
+.links a:hover{color:var(--g)}
+.burger{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--ln);align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.burger span{display:block;width:20px;height:2px;background:var(--tx);border-radius:2px;transition:transform var(--t),opacity var(--t)}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mmenu{display:none;flex-direction:column;padding:8px 24px 22px;border-top:1px solid var(--ln);background:rgba(10,10,10,.96)}
+.mmenu.open{display:flex}
+.mmenu a{padding:15px 0;border-bottom:1px solid var(--ln);font-weight:600}
+.mmenu .btn{margin-top:18px;border:0}
+/* HERO */
+.hero{padding:96px 0 80px}
+.hero h1{font-size:clamp(3.2rem,10.5vw,8.4rem);letter-spacing:-.06em;line-height:.92;margin-bottom:28px}
+.hero .lead{font-size:1.25rem;margin-bottom:36px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:70px}
+.stat{padding:22px;border:1px solid var(--ln);border-radius:var(--r);background:rgba(17,18,20,.7);backdrop-filter:blur(6px)}
+.stat strong{display:block;font-size:2rem;letter-spacing:-.04em;line-height:1.1;color:var(--g)}
+.stat span{font-size:.88rem;color:var(--mu)}
+/* CARDS */
+.grid{display:grid;gap:18px;margin-top:48px}
+.g4{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}.g6{grid-template-columns:repeat(3,1fr)}
+.card{background:rgba(17,18,20,.82);border:1px solid var(--ln);border-radius:var(--r);padding:28px;transition:transform var(--t),border-color var(--t),box-shadow var(--t);backdrop-filter:blur(6px);position:relative}
+.card:hover{transform:translateY(-6px);border-color:var(--g);box-shadow:0 18px 50px rgba(0,0,0,.5),0 0 30px rgba(198,255,0,.08)}
+.q .tag{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mu);font-weight:700}
+.q p{font-size:1.12rem;letter-spacing:-.02em;margin:14px 0 18px;font-weight:600;line-height:1.4}
+.q .qm{font-size:3rem;line-height:.6;color:var(--g);font-weight:800;display:block}
+.note{margin-top:26px;font-size:.84rem;color:var(--mu)}
+.ico{width:54px;height:54px;border-radius:14px;background:rgba(198,255,0,.1);border:1px solid rgba(198,255,0,.3);display:flex;align-items:center;justify-content:center;font-size:1.6rem;margin-bottom:20px}
+.card h3{font-size:1.4rem;margin-bottom:10px}
+.card p.d{color:var(--mu);font-size:.97rem;margin-bottom:18px}
+.ticks{list-style:none;display:grid;gap:9px;font-size:.93rem}
+.ticks li{display:flex;gap:10px;align-items:flex-start}
+.ticks li:before{content:"";flex:0 0 18px;height:18px;margin-top:3px;border-radius:50%;background:var(--g) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230A0A0A' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/12px no-repeat}
+/* CASES */
+.case{cursor:pointer;text-align:left;width:100%;padding:0;overflow:hidden;display:flex;flex-direction:column}
+.case .vis{height:150px;display:flex;align-items:center;justify-content:center;font-size:3.6rem;position:relative}
+.case .vis em{position:absolute;top:14px;left:14px;font-style:normal;font-size:.68rem;font-weight:800;letter-spacing:.1em;background:rgba(10,10,10,.75);color:var(--g);padding:5px 10px;border-radius:999px}
+.case .bd{padding:24px 26px 28px}
+.case h3{font-size:1.25rem;margin-bottom:8px}
+.case p{color:var(--mu);font-size:.93rem;margin-bottom:16px}
+.more{color:var(--g);font-weight:700;font-size:.9rem}
+/* PROCESS */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:48px}
+.step{padding:28px;border-top:2px solid var(--ln);transition:border-color var(--t)}
+.step:hover{border-color:var(--g)}
+.step .n{font-size:5rem;font-weight:800;letter-spacing:-.07em;line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--g)}
+.step h3{font-size:1.25rem;margin:14px 0 8px}
+.step p{color:var(--mu);font-size:.95rem}
+/* PRICING */
+.price{display:flex;flex-direction:column}
+.price.pop{border:2px solid var(--g);box-shadow:0 0 50px rgba(198,255,0,.14);background:rgba(20,24,12,.85)}
+.badge{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--g);color:#0A0A0A;font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:6px 14px;border-radius:999px;white-space:nowrap}
+.price .nm{font-weight:700;color:var(--mu);font-size:.95rem}
+.price .amt{font-size:3rem;font-weight:800;letter-spacing:-.05em;line-height:1.1;margin:8px 0 2px}
+.price .amt small{font-size:1rem;color:var(--mu);font-weight:600;letter-spacing:0}
+.price .sub{color:var(--mu);font-size:.85rem;margin-bottom:22px}
+.price .ticks{margin-bottom:28px;flex:1}
+.price .btn{width:100%}
+/* TRUST */
+.trust .card{display:flex;gap:16px;align-items:flex-start;padding:24px}
+.trust .ico{margin:0;flex:0 0 54px}
+.trust h3{font-size:1.1rem;margin-bottom:4px}
+.trust p{color:var(--mu);font-size:.9rem}
+/* FAQ */
+.faq{max-width:860px;margin-top:44px;display:grid;gap:12px}
+.fq{border:1px solid var(--ln);border-radius:var(--r);background:rgba(17,18,20,.82);transition:border-color var(--t)}
+.fq.open{border-color:var(--g)}
+.fq button{width:100%;text-align:left;padding:22px 26px;display:flex;justify-content:space-between;align-items:center;gap:16px;font-weight:700;font-size:1.05rem;letter-spacing:-.02em}
+.fq .pl{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--g);position:relative;transition:transform var(--t),background var(--t)}
+.fq .pl:before,.fq .pl:after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;background:var(--g);transform:translate(-50%,-50%)}
+.fq .pl:after{transform:translate(-50%,-50%) rotate(90deg);transition:transform var(--t)}
+.fq.open .pl{background:var(--g);transform:rotate(180deg)}
+.fq.open .pl:before,.fq.open .pl:after{background:#0A0A0A}
+.fq.open .pl:after{transform:translate(-50%,-50%) rotate(0)}
+.fa{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.fa p{padding:0 26px 24px;color:var(--mu);font-size:.97rem}
+/* FINAL */
+.final{text-align:center;padding:130px 0}
+.final h2{font-size:clamp(2.6rem,8vw,6.2rem);max-width:none;letter-spacing:-.055em;margin:0 auto 34px}
+.final .lead{margin:0 auto 34px}
+/* FOOTER */
+footer{border-top:1px solid var(--ln);background:rgba(10,10,10,.92);padding:70px 0 30px}
+.fg{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px}
+.fg h4{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mu);margin-bottom:16px}
+.fg ul{list-style:none;display:grid;gap:10px;font-size:.93rem}
+.fg a,.fg button{color:#d4d4d8;transition:color var(--t);text-align:left}
+.fg a:hover,.fg button:hover{color:var(--g)}
+.fg .about{color:var(--mu);font-size:.9rem;margin:14px 0;max-width:34ch}
+.fg .co{font-size:.8rem;color:#7c7c85;line-height:1.7}
+.ph{color:#9aa06a}
+.fb{margin-top:50px;padding-top:24px;border-top:1px solid var(--ln);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.82rem;color:var(--mu)}
+.fb nav{display:flex;gap:18px;flex-wrap:wrap}
+.fb button:hover{color:var(--g)}
+/* MODAL */
+.ov{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.76);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:20px}
+.ov.open{display:flex;animation:fade .2s ease}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes rise{from{opacity:0;transform:translateY(18px) scale(.98)}to{opacity:1;transform:none}}
+.md{background:var(--bk2);border:1px solid #33373d;border-radius:22px;width:100%;max-width:640px;max-height:88vh;overflow:auto;padding:36px;position:relative;animation:rise .25s ease;box-shadow:0 30px 100px rgba(0,0,0,.7),0 0 40px rgba(198,255,0,.07)}
+.md h3{font-size:1.7rem;margin:6px 0 18px;padding-right:40px}
+.md h5{font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;color:var(--g);margin:20px 0 6px}
+.md p,.md li{color:#cfcfd4;font-size:.96rem}
+.md ul{padding-left:20px;display:grid;gap:4px}
+.md .disc{margin-top:24px;padding:14px 16px;border:1px dashed #4a4f57;border-radius:12px;font-size:.84rem;color:var(--mu)}
+.md .x{position:absolute;top:18px;right:18px;width:40px;height:40px;border-radius:50%;border:1px solid var(--ln);font-size:1.3rem;line-height:1;transition:border-color var(--t),color var(--t)}
+.md .x:hover{border-color:var(--g);color:var(--g)}
+.md .btn{margin-top:22px}
+/* REVEAL */
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+/* RESPONSIVE */
+@media(max-width:900px){
+ section{padding:80px 0}
+ .links,.nav>.btn{display:none}
+ .burger{display:flex}
+ .stats{grid-template-columns:repeat(2,1fr);margin-top:50px}
+ .g4,.g3,.g6{grid-template-columns:repeat(2,1fr)}
+ .steps{grid-template-columns:repeat(2,1fr)}
+ .fg{grid-template-columns:1fr 1fr}
+ .price.pop{order:-1}
+}
+@media(max-width:600px){
+ .wrap{padding:0 18px}
+ section{padding:64px 0}
+ .hero{padding:56px 0 50px}
+ .g4,.g3,.g2,.g6,.steps{grid-template-columns:1fr}
+ .stats{grid-template-columns:repeat(2,1fr);gap:10px}
+ .stat{padding:16px}.stat strong{font-size:1.6rem}
+ .cta-row .btn{width:100%}
+ .fg{grid-template-columns:1fr}
+ .md{padding:26px 22px}
+ .fq button{padding:18px}.fa p{padding:0 18px 20px}
+ .final{padding:80px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{transition:none}}
+</style>
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<header>
+ <div class="wrap nav">
+  <a href="#top" class="logo" aria-label="bitir.online ana sayfa">bitir<b>.online</b></a>
+  <nav class="links" aria-label="Ana menü">
+   <a href="#sorun">Sorun</a><a href="#hizmetler">Hizmetler</a><a href="#isler">İşler</a><a href="#fiyatlar">Fiyatlar</a><a href="#sss">SSS</a>
+  </nav>
+  <a class="btn btn-p btn-sm" href="https://wa.me/905446452430?text=Merhaba%2C%20BITIR.ONLINE%20hizmetleri%20hakk%C4%B1nda%20g%C3%B6r%C3%BC%C5%9Fmek%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp üzerinden görüşme başlat">WhatsApp ile Görüş</a>
+  <button class="burger" id="burger" aria-label="Menüyü aç/kapat" aria-expanded="false" aria-controls="mmenu"><span></span><span></span><span></span></button>
+ </div>
+ <nav class="mmenu" id="mmenu" aria-label="Mobil menü">
+  <a href="#sorun">Sorun</a><a href="#hizmetler">Hizmetler</a><a href="#isler">İşler</a><a href="#fiyatlar">Fiyatlar</a><a href="#sss">SSS</a>
+  <a class="btn btn-p" href="https://wa.me/905446452430?text=Merhaba%2C%20BITIR.ONLINE%20hizmetleri%20hakk%C4%B1nda%20g%C3%B6r%C3%BC%C5%9Fmek%20istiyorum." target="_blank" rel="noopener">WhatsApp ile Görüş</a>
+ </nav>
+</header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h-hero">
+ <div class="wrap">
+  <span class="eyebrow">E-ticaret · Operasyon · Dijital proje</span>
+  <h1 id="h-hero">Başladığını <span class="hl">Bitir</span>.</h1>
+  <p class="lead">Yarım kalan mağazanı, operasyonunu ve dijital projeni sabit fiyat, yazılı kapsam ve net takvimle tamamlıyoruz. Sen satışa odaklan, biz bitirelim.</p>
+  <div class="cta-row">
+   <a class="btn btn-p" href="mailto:info@bitir.online?subject=%C3%9Ccretsiz%20Denetim%20Talebi">Ücretsiz Denetim İste →</a>
+   <a class="btn btn-s" href="#fiyatlar">Fiyatları Gör</a>
+  </div>
+  <div class="stats" role="list">
+   <div class="stat" role="listitem"><strong>30 gün</strong><span>Eksiksiz veri paketinden itibaren teslim hedefi</span></div>
+   <div class="stat" role="listitem"><strong>Yazılı</strong><span>Kapsam ve teslim takvimi</span></div>
+   <div class="stat" role="listitem"><strong>Kontrollü</strong><span>Sınırlı erişim ve düzenli bilgilendirme</span></div>
+   <div class="stat" role="listitem"><strong>Ücretsiz</strong><span>İlk değerlendirme</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="sorun" aria-labelledby="h-sorun">
+ <div class="wrap">
+  <span class="eyebrow">Sorun</span>
+  <h2 id="h-sorun" class="rv">Mağaza açmak kolay. <span class="hl">Bitirmek</span> zor.</h2>
+  <p class="lead rv">Satıcılardan en sık duyduğumuz dört cümle:</p>
+  <div class="grid g4">
+   <article class="card q rv"><span class="tag">Yeni mağaza sahibi</span><span class="qm" aria-hidden="true">“</span><p>Mağazayı açtım ama 200 üründen 40'ını yükleyebildim.</p></article>
+   <article class="card q rv"><span class="tag">Üretici / toptancı</span><span class="qm" aria-hidden="true">“</span><p>Her ürün için kategori ve özellik alanlarında kayboluyorum, katalog reddedilince baştan başlıyorum.</p></article>
+   <article class="card q rv"><span class="tag">Tek kişilik ekip</span><span class="qm" aria-hidden="true">“</span><p>Gün boyu sipariş ve müşteriyle uğraşıyorum, ürün girişine zaman kalmıyor.</p></article>
+   <article class="card q rv"><span class="tag">Yarım proje sahibi</span><span class="qm" aria-hidden="true">“</span><p>Freelancer yarı yolda kayboldu, ne nerede kaldı bilmiyorum.</p></article>
+  </div>
+  <p class="note">Bu cümleler, satıcı görüşmelerinde sık karşılaşılan ifadelerin örnekleridir; belirli bir müşteriye ait değildir.</p>
+ </div>
+</section>
+
+<section id="hizmetler" aria-labelledby="h-hiz">
+ <div class="wrap">
+  <span class="eyebrow">Hizmetler</span>
+  <h2 id="h-hiz" class="rv">Üç iş. Hepsi <span class="hl">bitirmek</span> için.</h2>
+  <div class="grid g3">
+   <article class="card rv"><div class="ico" aria-hidden="true">🛒</div><h3>Mağaza Tamamlama</h3><p class="d">Trendyol, Hepsiburada ve Shopify mağazanı satışa hazır hale getiriyoruz.</p>
+    <ul class="ticks"><li>Ürün girişi ve başlık/açıklama düzeni</li><li>Kategori ve özellik eşleme</li><li>Toplu katalog dönüştürme (Excel/XML)</li><li>Fotoğraf koordinasyonu ve kontrol listesi</li></ul></article>
+   <article class="card rv"><div class="ico" aria-hidden="true">⚙️</div><h3>Operasyon Bitirme</h3><p class="d">Tekrarlayan işleri tabloya, rapora ve otomasyona çeviriyoruz.</p>
+    <ul class="ticks"><li>Stok ve sipariş takip tabloları</li><li>Haftalık/aylık otomatik raporlar</li><li>Tedarikçi dosyası standardizasyonu</li><li>Yazılı süreç ve devir belgesi</li></ul></article>
+   <article class="card rv"><div class="ico" aria-hidden="true">🛟</div><h3>Proje Kurtarma</h3><p class="d">Yarım kalmış dijital işi denetleyip sabit kapsamla bitiriyoruz.</p>
+    <ul class="ticks"><li>Mevcut durum denetimi ve eksik listesi</li><li>Sabit fiyatlı bitirme teklifi</li><li>Aşamalı teslim ve onay</li><li>Kapanışta teslim raporu</li></ul></article>
+  </div>
+ </div>
+</section>
+
+<section id="isler" aria-labelledby="h-isler">
+ <div class="wrap">
+  <span class="eyebrow">İşler</span>
+  <h2 id="h-isler" class="rv">Nasıl çalıştığımızı <span class="hl">örneklerle</span> gör.</h2>
+  <p class="lead rv">Aşağıdakiler tipik satıcı senaryolarının örnekleridir. İlk projelerimiz tamamlandıkça gerçek vaka çalışmalarıyla değiştirilecek.</p>
+  <div class="grid g3">
+   <button class="card case rv" data-case="0" aria-haspopup="dialog"><div class="vis" style="background:linear-gradient(135deg,#1d2b00,#3c5200)"><em>ÖRNEK SENARYO</em><span aria-hidden="true">🧵</span></div><div class="bd"><h3>Tekstil üreticisi · 180 ürün</h3><p>Trendyol'da 40 ürün yüklü, kalan katalog bekliyor.</p><span class="more">Senaryoyu aç →</span></div></button>
+   <button class="card case rv" data-case="1" aria-haspopup="dialog"><div class="vis" style="background:linear-gradient(135deg,#0f1f2b,#1f4358)"><em>ÖRNEK SENARYO</em><span aria-hidden="true">💄</span></div><div class="bd"><h3>Kozmetik markası · 100 ürün</h3><p>Shopify mağazası var, pazaryeri kataloğu yok.</p><span class="more">Senaryoyu aç →</span></div></button>
+   <button class="card case rv" data-case="2" aria-haspopup="dialog"><div class="vis" style="background:linear-gradient(135deg,#2b1a0f,#58341a)"><em>ÖRNEK SENARYO</em><span aria-hidden="true">🏠</span></div><div class="bd"><h3>Ev tekstili toptancısı · 520 ürün</h3><p>Tedarikçi XML'i var, pazaryeri formatı yok.</p><span class="more">Senaryoyu aç →</span></div></button>
+  </div>
+ </div>
+</section>
+
+<section id="surec" aria-labelledby="h-surec">
+ <div class="wrap">
+  <span class="eyebrow">Süreç</span>
+  <h2 id="h-surec" class="rv">Dört adım. Sürpriz <span class="hl">yok</span>.</h2>
+  <div class="steps">
+   <div class="step rv"><div class="n" aria-hidden="true">01</div><h3>Ücretsiz Denetim</h3><p>Mağazanı ve dosyalarını inceler, eksikleri listeleriz.</p></div>
+   <div class="step rv"><div class="n" aria-hidden="true">02</div><h3>Sabit Fiyat &amp; Takvim</h3><p>Kapsam, fiyat ve teslim tarihi yazılı sözleşmeye girer.</p></div>
+   <div class="step rv"><div class="n" aria-hidden="true">03</div><h3>Canlı Teslimat</h3><p>İşi aşamalı teslim eder, her aşamada onayını alırız.</p></div>
+   <div class="step rv"><div class="n" aria-hidden="true">04</div><h3>Teslim Raporu</h3><p>Yapılanları, kalanları ve sonraki adımları raporlarız.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="fiyatlar" aria-labelledby="h-fiy">
+ <div class="wrap">
+  <span class="eyebrow">Fiyatlar</span>
+  <h2 id="h-fiy" class="rv">Sabit fiyat. <span class="hl">Net</span> kapsam.</h2>
+  <p class="lead rv">Fiyatlar KDV hariçtir. Ödeme planı sözleşmede yazılır. Fotoğraf çekimi ayrı kalemdir.</p>
+  <div class="grid g3" style="margin-top:56px">
+   <article class="card price rv"><span class="nm">Başlangıç</span><div class="amt">9.900 ₺<small> + KDV</small></div><div class="sub">100 ürüne kadar</div>
+    <ul class="ticks"><li>100 ürün girişi</li><li>Başlık, açıklama, özellik düzeni</li><li>Kategori eşleme</li><li>2 tur revizyon</li><li>Teslim raporu</li></ul>
+    <a class="btn btn-s" href="mailto:info@bitir.online?subject=Teklif%20-%20Ba%C5%9Flang%C4%B1%C3%A7%20Paketi" aria-label="Başlangıç paketi için teklif al">Teklif Al</a></article>
+   <article class="card price pop rv"><span class="badge">En Çok Tercih Edilen</span><span class="nm">Büyüme</span><div class="amt">19.900 ₺<small> + KDV</small></div><div class="sub">300 ürüne kadar</div>
+    <ul class="ticks"><li>300 ürün girişi</li><li>Toplu katalog dönüştürme</li><li>Kategori ve özellik eşleme</li><li>Fotoğraf koordinasyonu</li><li>Aşamalı teslim ve onay</li><li>2 tur revizyon + teslim raporu</li></ul>
+    <a class="btn btn-p" href="mailto:info@bitir.online?subject=Teklif%20-%20B%C3%BCy%C3%BCme%20Paketi" aria-label="Büyüme paketi için teklif al">Teklif Al</a></article>
+   <article class="card price rv"><span class="nm">Kapsamlı</span><div class="amt">29.900 ₺<small> + KDV</small></div><div class="sub">500+ ürün</div>
+    <ul class="ticks"><li>500+ ürün girişi</li><li>Excel/XML dönüştürme hattı</li><li>Çoklu pazaryeri uyumu</li><li>Haftalık ilerleme raporu</li><li>Yazılı süreç ve devir belgesi</li><li>Öncelikli iletişim</li></ul>
+    <a class="btn btn-s" href="mailto:info@bitir.online?subject=Teklif%20-%20Kapsaml%C4%B1%20Paket" aria-label="Kapsamlı paket için teklif al">Teklif Al</a></article>
+  </div>
+ </div>
+</section>
+
+<section id="guven" aria-labelledby="h-guven">
+ <div class="wrap">
+  <span class="eyebrow">Güven</span>
+  <h2 id="h-guven" class="rv">Önce <span class="hl">güven</span>, sonra iş.</h2>
+  <div class="grid g6 trust">
+   <article class="card rv"><div class="ico" aria-hidden="true">🧾</div><div><h3>Açık Kapsam</h3><p>İşin kapsamı, teslim adımları ve ücret başlamadan önce yazılı olarak netleştirilir.</p></div></article>
+   <article class="card rv"><div class="ico" aria-hidden="true">🛡️</div><div><h3>Veri Güvenliği</h3><p>Gerekli olmayan erişimleri istemeyiz; erişim kapsamını iş başında netleştiririz.</p></div></article>
+   <article class="card rv"><div class="ico" aria-hidden="true">📄</div><div><h3>Yazılı Sözleşme</h3><p>Kapsam, fiyat ve takvim yazılı olur.</p></div></article>
+   <article class="card rv"><div class="ico" aria-hidden="true">🔐</div><div><h3>Sınırlı Erişim</h3><p>Mümkünse alt kullanıcı yetkisi; şifre paylaşımı yok.</p></div></article>
+   <article class="card rv"><div class="ico" aria-hidden="true">↩️</div><div><h3>Net İade Koşulları</h3><p>Başlanmamış iş için iade; koşullar sözleşmede.</p></div></article>
+   <article class="card rv"><div class="ico" aria-hidden="true">🤝</div><div><h3>Doğrudan İletişim</h3><p>İşin başından teslimine kadar doğrudan iletişim kurarsın.</p></div></article>
+  </div>
+ </div>
+</section>
+
+<section id="sss" aria-labelledby="h-sss">
+ <div class="wrap">
+  <span class="eyebrow">SSS</span>
+  <h2 id="h-sss" class="rv">Merak <span class="hl">edilenler</span>.</h2>
+  <div class="faq" id="faq">
+   <div class="fq"><button aria-expanded="false" aria-controls="a1" id="q1">Hesap güvenliği nasıl sağlanıyor?<span class="pl" aria-hidden="true"></span></button><div class="fa" id="a1" role="region" aria-labelledby="q1"><p>Mümkün olan her yerde alt kullanıcı veya sınırlı yetki isteriz; ana şifre paylaşımı istemeyiz. Erişim kapsamı yazılı yetki belgesine girer, iş bitince yetkiler kapatılır. Pazaryerinin kendi kuralları önceliklidir.</p></div></div>
+   <div class="fq"><button aria-expanded="false" aria-controls="a2" id="q2">30 gün teslim nasıl işliyor?<span class="pl" aria-hidden="true"></span></button><div class="fa" id="a2" role="region" aria-labelledby="q2"><p>30 gün, eksiksiz veri paketinin (ürün listesi, görseller, marka yetkileri) tesliminden itibaren başlar. Onay ve materyal gecikmeleri ile pazaryerinin kategori/marka onay süreleri bu süreye dahil değildir. Teslim tarihi sözleşmede yazılır.</p></div></div>
+   <div class="fq"><button aria-expanded="false" aria-controls="a3" id="q3">KDV ve fatura nasıl?<span class="pl" aria-hidden="true"></span></button><div class="fa" id="a3" role="region" aria-labelledby="q3"><p>Ücret, iş kapsamı ve ödeme koşulları teklif aşamasında açıkça belirtilir. Gerekli belgeler ve faturalandırma koşulları işe başlamadan önce netleştirilir.</p></div></div>
+   <div class="fq"><button aria-expanded="false" aria-controls="a4" id="q4">Fotoğrafım yoksa ne olur?<span class="pl" aria-hidden="true"></span></button><div class="fa" id="a4" role="region" aria-labelledby="q4"><p>Görsel koordinasyonunu üstleniriz: çekim brifi, kontrol listesi ve uygun fotoğrafçı yönlendirmesi. Fotoğraf çekimi paket dışıdır ve ayrıca teklif edilir. Görseller gelmeden ilgili ürünler yayına hazır sayılmaz.</p></div></div>
+   <div class="fq"><button aria-expanded="false" aria-controls="a5" id="q5">Bir freelancerdan farkınız ne?<span class="pl" aria-hidden="true"></span></button><div class="fa" id="a5" role="region" aria-labelledby="q5"><p>Yazılı kapsam, aşamalı teslim ve düzenli bilgilendirme. Her işte kimin çalıştığını, nelerin yapılacağını ve nelerin kapsam dışında olduğunu baştan netleştiririz.</p></div></div>
+   <div class="fq"><button aria-expanded="false" aria-controls="a6" id="q6">Ödeme ne zaman yapılıyor?<span class="pl" aria-hidden="true"></span></button><div class="fa" id="a6" role="region" aria-labelledby="q6"><p>Ödeme planı sözleşmede yazılır; genel yapı iş başlangıcında bir kısmı, teslimde kalanı şeklindedir. Ücretsiz denetim aşamasında hiçbir ödeme alınmaz.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="final" id="iletisim" aria-labelledby="h-final">
+ <div class="wrap">
+  <h2 id="h-final" class="rv">Mağazanı bu ay <span class="hl">bitir</span>.</h2>
+  <p class="lead rv">Ücretsiz denetimle başla: eksiklerini listeleyelim, sabit fiyatla teklif verelim.</p>
+  <div class="cta-row" style="justify-content:center"><a class="btn btn-p" href="mailto:info@bitir.online?subject=BITIR.ONLINE%20-%20%C3%9Ccretsiz%20De%C4%9Ferlendirme">E-posta gönder →</a><a class="btn btn-s" href="https://wa.me/905446452430?text=Merhaba%2C%20BITIR.ONLINE%20hizmetleri%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp ile yaz</a></div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fg">
+   <div>
+    <a href="#top" class="logo" aria-label="Sayfa başı">bitir<b>.online</b></a>
+    <p class="about">Yarım kalan e-ticaret mağazalarını ve dijital projeleri sabit fiyatla tamamlıyoruz.</p>
+    <p class="co">İletişim: <a href="mailto:info@bitir.online">info@bitir.online</a><br><a href="https://wa.me/905446452430" target="_blank" rel="noopener">WhatsApp üzerinden yaz</a></p>
+   </div>
+   <div><h4>Hizmetler</h4><ul><li><a href="#hizmetler">Mağaza Tamamlama</a></li><li><a href="#hizmetler">Operasyon Bitirme</a></li><li><a href="#hizmetler">Proje Kurtarma</a></li><li><a href="#fiyatlar">Fiyatlar</a></li></ul></div>
+   <div><h4>Kurumsal</h4><ul><li><button data-modal="about">Hakkımızda</button></li><li><a href="#surec">Süreç</a></li><li><a href="#guven">Güven</a></li><li><a href="#iletisim">İletişim</a></li></ul></div>
+   <div><h4>Yasal</h4><ul><li><button data-modal="kvkk">KVKK Aydınlatma</button></li><li><button data-modal="gizlilik">Gizlilik Politikası</button></li><li><button data-modal="cerez">Çerez Politikası</button></li><li><button data-modal="mesafeli">Mesafeli Satış</button></li></ul></div>
+  </div>
+  <div class="fb"><span>© <span id="yr">2026</span> bitir.online · Tüm hakları saklıdır.</span><nav aria-label="Yasal kısa linkler"><button data-modal="kvkk">KVKK</button><button data-modal="gizlilik">Gizlilik</button><button data-modal="cerez">Çerez</button></nav></div>
+ </div>
+</footer>
+
+<div class="ov" id="ov" aria-hidden="true">
+ <div class="md" id="md" role="dialog" aria-modal="true" aria-labelledby="mt" tabindex="-1">
+  <button class="x" id="mx" aria-label="Pencereyi kapat">×</button>
+  <div id="mb"></div>
+ </div>
+</div>
+
+<script>
+(function(){
+"use strict";
+document.documentElement.classList.add("js");
+/* ---------- CANVAS ---------- */
+var cv=document.getElementById("bg"),cx=cv.getContext("2d"),W=0,H=0,P=[],dpr=1,running=true,
+ reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches,last=0;
+function size(){
+ dpr=Math.min(window.devicePixelRatio||1,2);W=window.innerWidth;H=window.innerHeight;
+ cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);
+ var n=Math.max(28,Math.min(W<700?42:88,Math.floor(W*H/15000)));
+ while(P.length<n)P.push(mk());
+ P.length=n;
+}
+function mk(){return{x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.45,vy:(Math.random()-.5)*.45,r:Math.random()*1.4+.8}}
+var LD=140,mouse={x:-999,y:-999};
+window.addEventListener("pointermove",function(e){mouse.x=e.clientX;mouse.y=e.clientY},{passive:true});
+function frame(t){
+ if(!running)return;
+ var dt=Math.min((t-last)/16.67,3)||1;last=t;
+ var sp=reduce?.35:1;
+ cx.clearRect(0,0,W,H);
+ var i,j,p,q,dx,dy,d;
+ for(i=0;i<P.length;i++){
+  p=P[i];p.x+=p.vx*dt*sp;p.y+=p.vy*dt*sp;
+  if(p.x<-20)p.x=W+20;else if(p.x>W+20)p.x=-20;
+  if(p.y<-20)p.y=H+20;else if(p.y>H+20)p.y=-20;
+ }
+ cx.lineWidth=1;
+ for(i=0;i<P.length;i++){
+  p=P[i];
+  for(j=i+1;j<P.length;j++){
+   q=P[j];dx=p.x-q.x;dy=p.y-q.y;
+   if(dx>LD||dx<-LD||dy>LD||dy<-LD)continue;
+   d=dx*dx+dy*dy;
+   if(d<LD*LD){cx.strokeStyle="rgba(198,255,0,"+((1-Math.sqrt(d)/LD)*.22).toFixed(3)+")";cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(q.x,q.y);cx.stroke()}
+  }
+  dx=p.x-mouse.x;dy=p.y-mouse.y;d=dx*dx+dy*dy;
+  if(d<170*170){cx.strokeStyle="rgba(198,255,0,"+((1-Math.sqrt(d)/170)*.4).toFixed(3)+")";cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(mouse.x,mouse.y);cx.stroke()}
+ }
+ for(i=0;i<P.length;i++){
+  p=P[i];
+  cx.fillStyle="rgba(198,255,0,.07)";cx.beginPath();cx.arc(p.x,p.y,p.r*4.5,0,6.2832);cx.fill();
+  cx.fillStyle="rgba(198,255,0,.85)";cx.beginPath();cx.arc(p.x,p.y,p.r,0,6.2832);cx.fill();
+ }
+ requestAnimationFrame(frame);
+}
+size();
+var rt;window.addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(size,120)});
+document.addEventListener("visibilitychange",function(){
+ if(document.hidden){running=false}else if(!running){running=true;last=performance.now();requestAnimationFrame(frame)}
+});
+requestAnimationFrame(frame);
+
+/* ---------- NAV ---------- */
+var burger=document.getElementById("burger"),mm=document.getElementById("mmenu");
+function menu(open){mm.classList.toggle("open",open);burger.setAttribute("aria-expanded",open?"true":"false")}
+burger.addEventListener("click",function(){menu(!mm.classList.contains("open"))});
+document.addEventListener("click",function(e){
+ var a=e.target.closest&&e.target.closest('a[href^="#"]');
+ if(!a)return;
+ var id=a.getAttribute("href");
+ if(id.length<2)return;
+ var el=id==="#top"?document.body:document.querySelector(id);
+ if(!el)return;
+ e.preventDefault();menu(false);
+ if(id==="#top")window.scrollTo({top:0,behavior:reduce?"auto":"smooth"});
+ else el.scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"});
+});
+window.addEventListener("resize",function(){if(window.innerWidth>900)menu(false)});
+
+/* ---------- REVEAL ---------- */
+var rvs=document.querySelectorAll(".rv");
+if("IntersectionObserver" in window){
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12,rootMargin:"0px 0px -40px 0px"});
+ rvs.forEach(function(el,i){el.style.transitionDelay=(i%4)*70+"ms";io.observe(el)});
+}else rvs.forEach(function(el){el.classList.add("in")});
+
+/* ---------- FAQ ---------- */
+var fqs=document.querySelectorAll(".fq");
+fqs.forEach(function(f){
+ var b=f.querySelector("button"),a=f.querySelector(".fa");
+ b.addEventListener("click",function(){
+  var willOpen=!f.classList.contains("open");
+  fqs.forEach(function(o){o.classList.remove("open");o.querySelector("button").setAttribute("aria-expanded","false");o.querySelector(".fa").style.maxHeight="0"});
+  if(willOpen){f.classList.add("open");b.setAttribute("aria-expanded","true");a.style.maxHeight=a.scrollHeight+"px"}
+ });
+});
+window.addEventListener("resize",function(){var o=document.querySelector(".fq.open .fa");if(o)o.style.maxHeight=o.scrollHeight+"px"});
+
+/* ---------- MODAL ---------- */
+var ov=document.getElementById("ov"),md=document.getElementById("md"),mb=document.getElementById("mb"),mx=document.getElementById("mx"),prev=null;
+var MAIL="mailto:info@bitir.online";
+var DISC='Bu kart gerçek bir müşteri vakası değildir; tipik bir satıcı senaryosunun örneğidir. Rakamlar hedeftir, garanti değildir. İlk projeler tamamlandıkça gerçek vaka çalışmalarıyla değiştirilecektir.';
+var CASES=[
+ {e:"🧵",t:"Tekstil üreticisi · 180 ürün",m:"Trendyol'da satış yapan küçük bir üretici (varsayımsal)",s:"Mağazada 40 ürün yüklü, 140 ürün Excel'de bekliyor. Başlıklar tutarsız, özellik alanları eksik, bazı kategoriler yanlış seçilmiş.",c:["Ürün verisinin tek şablonda standardize edilmesi","Başlık ve açıklama düzeni, kategori/özellik eşleme","Toplu yükleme ve ret nedenlerinin düzeltilmesi","Aşamalı teslim, her aşamada müşteri onayı"],r:"Eksiksiz veri paketinden itibaren 30 gün içinde 180 ürünün tamamının yayına hazır olması.",f:"19.900 ₺ + KDV (Büyüme paketi)"},
+ {e:"💄",t:"Kozmetik markası · 100 ürün",m:"Kendi Shopify mağazası olan bir marka (varsayımsal)",s:"Web sitesi çalışıyor ama pazaryeri kataloğu hiç oluşturulmamış. İçerik dili ve ürün özellikleri pazaryeri formatına uygun değil.",c:["Mağaza içeriğinin pazaryeri formatına dönüştürülmesi","Marka yetki belgelerinin ve zorunlu alanların kontrolü","Görsel kontrol listesi ve eksik fotoğraf brifi","Teslim raporu ve bakım önerileri"],r:"100 ürünün pazaryerine yüklenmeye hazır, hatasız katalog olarak teslimi.",f:"9.900 ₺ + KDV (Başlangıç paketi)"},
+ {e:"🏠",t:"Ev tekstili toptancısı · 520 ürün",m:"Tedarikçi XML/Excel dosyası olan bir toptancı (varsayımsal)",s:"Tedarikçi dosyası her ürünü farklı biçimde veriyor. Varyantlar (renk/beden) karışık, manuel giriş aylar sürüyor.",c:["Tedarikçi dosyasından pazaryeri formatına dönüştürme hattı","Varyant ve özellik eşleme kuralları","Haftalık ilerleme raporu","Yazılı süreç ve devir belgesi"],r:"520 ürünün kontrollü şekilde yayına hazırlanması ve ekibin aynı süreci kendi başına tekrar edebilmesi.",f:"29.900 ₺ + KDV (Kapsamlı paket)"}
+];
+var LEGAL={
+ about:{t:"Hakkımızda",h:'<p>bitir.online, yarım kalan e-ticaret mağazalarını, operasyonları ve dijital projeleri sabit fiyat ve yazılı kapsamla tamamlayan küçük ve uzman bir ekiptir.</p><h5>Çalışma ilkemiz</h5><ul><li>Kapsam, fiyat ve takvim yazılı olur.</li><li>Her tahsilat faturalıdır.</li><li>Erişim sınırlıdır, iş bitince kapatılır.</li><li>Ne yaptığımızı raporlarız.</li></ul>'},
+ kvkk:{t:"KVKK Aydınlatma Metni",h:'<p>İletişim formu veya e-posta yoluyla paylaştığınız bilgiler, talebinizi yanıtlamak amacıyla işlenebilir. Hizmet başlamadan önce veri işleme koşulları ve tarafların rolleri ayrıca netleştirilir.</p><h5>İşlenen veriler</h5><p>Ad-soyad, e-posta, telefon, mağaza bilgileri ve iletişim içerikleri.</p><h5>Amaç</h5><p>Teklif hazırlama, sözleşme ve hizmet sunumu, fatura düzenleme, yasal yükümlülükler.</p><h5>Aktarım</h5><p>Mali müşavir, ödeme ve barındırma sağlayıcıları ile yasal merciler. Yurt dışı aktarımda mevzuata uygun hareket edilir.</p><h5>Haklarınız</h5><p>KVKK m.11 kapsamında bilgi talep etme, düzeltme, silme ve itiraz haklarınız vardır. Başvuru: info@bitir.online</p>'},
+ gizlilik:{t:"Gizlilik Politikası",h:'<p>Bu site, iletişim talepleriniz dışında kişisel veri toplamaz. Bize e-posta ile ilettiğiniz bilgiler yalnızca talebinizi yanıtlamak ve teklif hazırlamak için kullanılır.</p><h5>Saklama</h5><p>Veriler amaç için gereken süre ve yasal saklama süreleri boyunca tutulur, sonra silinir veya anonimleştirilir.</p><h5>Güvenlik</h5><p>Müşteri hesaplarına erişimler yazılı yetkiye bağlıdır, kayıt altında tutulur ve iş bitince kapatılır.</p>'},
+ cerez:{t:"Çerez Politikası",h:'<p>Bu site şu anda analiz veya reklam amaçlı çerez kullanmamaktadır. İleride kullanılması halinde bu politika güncellenir ve gerekli onay mekanizması eklenir.</p>'},
+ mesafeli:{t:"Mesafeli Satış Bilgilendirmesi",h:'<p>Hizmetler yazılı sözleşme ile sunulur. Sözleşmede kapsam, fiyat (KDV hariç), ödeme planı, teslim süresi ve iade/iptal koşulları açıkça belirtilir.</p><h5>Cayma ve iade</h5><p>Tüketici hakları ve cayma koşulları, hizmetin niteliğine göre mevzuat ve sözleşme hükümlerine tabidir. Başlanmamış işler için iade koşulları sözleşmede yazılıdır.</p><h5>Fatura</h5><p>Her ödeme için e-arşiv fatura düzenlenir.</p>'}
+};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function openModal(html){
+ prev=document.activeElement;mb.innerHTML=html;ov.classList.add("open");ov.setAttribute("aria-hidden","false");
+ document.body.style.overflow="hidden";md.scrollTop=0;mx.focus();
+}
+function closeModal(){
+ if(!ov.classList.contains("open"))return;
+ ov.classList.remove("open");ov.setAttribute("aria-hidden","true");document.body.style.overflow="";
+ if(prev&&prev.focus)prev.focus();
+}
+function caseHTML(k){
+ var c=CASES[k];
+ return '<span class="eyebrow">Örnek senaryo '+c.e+'</span><h3 id="mt">'+esc(c.t)+'</h3>'+
+ '<h5>Müşteri</h5><p>'+esc(c.m)+'</p><h5>Sorun</h5><p>'+esc(c.s)+'</p><h5>Çözüm</h5><ul>'+c.c.map(function(x){return"<li>"+esc(x)+"</li>"}).join("")+'</ul>'+
+ '<h5>Hedeflenen sonuç</h5><p>'+esc(c.r)+'</p><h5>Fiyat</h5><p>'+esc(c.f)+'</p><p class="disc">'+DISC+'</p>'+
+ '<a class="btn btn-p" href="'+MAIL+'?subject=%C3%9Ccretsiz%20Denetim%20Talebi">Benzer bir iş için denetim iste →</a>';
+}
+function legalHTML(k){var l=LEGAL[k];return '<h3 id="mt">'+esc(l.t)+'</h3>'+l.h}
+document.addEventListener("click",function(e){
+ var cs=e.target.closest&&e.target.closest("[data-case]");
+ if(cs){openModal(caseHTML(+cs.getAttribute("data-case")));return}
+ var lg=e.target.closest&&e.target.closest("[data-modal]");
+ if(lg){openModal(legalHTML(lg.getAttribute("data-modal")));return}
+ if(e.target===ov)closeModal();
+});
+mx.addEventListener("click",closeModal);
+document.addEventListener("keydown",function(e){
+ if(e.key==="Escape"){closeModal();menu(false);return}
+ if(e.key==="Tab"&&ov.classList.contains("open")){
+  var f=md.querySelectorAll('button,a[href]'),a=f[0],z=f[f.length-1];
+  if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}
+  else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}
+ }
+});
+document.getElementById("yr").textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
