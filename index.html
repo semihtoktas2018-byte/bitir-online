@@ -119,7 +119,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(10,10,10,.72);backdrop-f
 .final .lead{margin:0 auto 34px}
 /* FOOTER */
 footer{border-top:1px solid var(--ln);background:rgba(10,10,10,.92);padding:70px 0 30px}
-.fg{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px}
+.fg{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
 .fg h4{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mu);margin-bottom:16px}
 .fg ul{list-style:none;display:grid;gap:10px;font-size:.93rem}
 .fg a,.fg button{color:#d4d4d8;transition:color var(--t);text-align:left}
@@ -199,7 +199,7 @@ footer{border-top:1px solid var(--ln);background:rgba(10,10,10,.92);padding:70px
   <h1 id="h-hero">Başladığını <span class="hl">Bitir</span>.</h1>
   <p class="lead">Yarım kalan mağazanı, operasyonunu ve dijital projeni sabit fiyat, yazılı kapsam ve net takvimle tamamlıyoruz. Sen satışa odaklan, biz bitirelim.</p>
   <div class="cta-row">
-   <a class="btn btn-p" href="mailto:info@bitir.online?subject=%C3%9Ccretsiz%20Denetim%20Talebi">Ücretsiz Denetim İste →</a>
+   <a class="btn btn-p" target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=info%40bitir.online&amp;su=%C3%9Ccretsiz%20Denetim%20Talebi">Ücretsiz Denetim İste →</a>
    <a class="btn btn-s" href="#fiyatlar">Fiyatları Gör</a>
   </div>
   <div class="stats" role="list">
@@ -275,13 +275,13 @@ footer{border-top:1px solid var(--ln);background:rgba(10,10,10,.92);padding:70px
   <div class="grid g3" style="margin-top:56px">
    <article class="card price rv"><span class="nm">Başlangıç</span><div class="amt">9.900 ₺<small> + KDV</small></div><div class="sub">100 ürüne kadar</div>
     <ul class="ticks"><li>100 ürün girişi</li><li>Başlık, açıklama, özellik düzeni</li><li>Kategori eşleme</li><li>2 tur revizyon</li><li>Teslim raporu</li></ul>
-    <a class="btn btn-s" href="mailto:info@bitir.online?subject=Teklif%20-%20Ba%C5%9Flang%C4%B1%C3%A7%20Paketi" aria-label="Başlangıç paketi için teklif al">Teklif Al</a></article>
+    <a class="btn btn-s" target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=info%40bitir.online&amp;su=Teklif%20-%20Ba%C5%9Flang%C4%B1%C3%A7%20Paketi" aria-label="Başlangıç paketi için teklif al">Teklif Al</a></article>
    <article class="card price pop rv"><span class="badge">En Çok Tercih Edilen</span><span class="nm">Büyüme</span><div class="amt">19.900 ₺<small> + KDV</small></div><div class="sub">300 ürüne kadar</div>
     <ul class="ticks"><li>300 ürün girişi</li><li>Toplu katalog dönüştürme</li><li>Kategori ve özellik eşleme</li><li>Fotoğraf koordinasyonu</li><li>Aşamalı teslim ve onay</li><li>2 tur revizyon + teslim raporu</li></ul>
-    <a class="btn btn-p" href="mailto:info@bitir.online?subject=Teklif%20-%20B%C3%BCy%C3%BCme%20Paketi" aria-label="Büyüme paketi için teklif al">Teklif Al</a></article>
+    <a class="btn btn-p" target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=info%40bitir.online&amp;su=Teklif%20-%20B%C3%BCy%C3%BCme%20Paketi" aria-label="Büyüme paketi için teklif al">Teklif Al</a></article>
    <article class="card price rv"><span class="nm">Kapsamlı</span><div class="amt">29.900 ₺<small> + KDV</small></div><div class="sub">500+ ürün</div>
     <ul class="ticks"><li>500+ ürün girişi</li><li>Excel/XML dönüştürme hattı</li><li>Çoklu pazaryeri uyumu</li><li>Haftalık ilerleme raporu</li><li>Yazılı süreç ve devir belgesi</li><li>Öncelikli iletişim</li></ul>
-    <a class="btn btn-s" href="mailto:info@bitir.online?subject=Teklif%20-%20Kapsaml%C4%B1%20Paket" aria-label="Kapsamlı paket için teklif al">Teklif Al</a></article>
+    <a class="btn btn-s" target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=info%40bitir.online&amp;su=Teklif%20-%20Kapsaml%C4%B1%20Paket" aria-label="Kapsamlı paket için teklif al">Teklif Al</a></article>
   </div>
  </div>
 </section>
@@ -320,7 +320,7 @@ footer{border-top:1px solid var(--ln);background:rgba(10,10,10,.92);padding:70px
  <div class="wrap">
   <h2 id="h-final" class="rv">Mağazanı bu ay <span class="hl">bitir</span>.</h2>
   <p class="lead rv">Ücretsiz denetimle başla: eksiklerini listeleyelim, sabit fiyatla teklif verelim.</p>
-  <div class="cta-row" style="justify-content:center"><a class="btn btn-p" href="mailto:info@bitir.online?subject=BITIR.ONLINE%20-%20%C3%9Ccretsiz%20De%C4%9Ferlendirme">E-posta gönder →</a><a class="btn btn-s" href="https://wa.me/905446452430?text=Merhaba%2C%20BITIR.ONLINE%20hizmetleri%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp ile yaz</a></div>
+  <div class="cta-row" style="justify-content:center"><a class="btn btn-p" target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=info%40bitir.online&amp;su=BITIR.ONLINE%20-%20%C3%9Ccretsiz%20De%C4%9Ferlendirme">E-posta gönder →</a><a class="btn btn-s" href="https://wa.me/905446452430?text=Merhaba%2C%20BITIR.ONLINE%20hizmetleri%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp ile yaz</a></div>
  </div>
 </section>
 </main>
@@ -328,11 +328,6 @@ footer{border-top:1px solid var(--ln);background:rgba(10,10,10,.92);padding:70px
 <footer>
  <div class="wrap">
   <div class="fg">
-   <div>
-    <a href="#top" class="logo" aria-label="Sayfa başı">bitir<b>.online</b></a>
-    <p class="about">Yarım kalan e-ticaret mağazalarını ve dijital projeleri sabit fiyatla tamamlıyoruz.</p>
-    <p class="co">İletişim: <a href="mailto:info@bitir.online">info@bitir.online</a><br><a href="https://wa.me/905446452430" target="_blank" rel="noopener">WhatsApp üzerinden yaz</a></p>
-   </div>
    <div><h4>Hizmetler</h4><ul><li><a href="#hizmetler">Mağaza Tamamlama</a></li><li><a href="#hizmetler">Operasyon Bitirme</a></li><li><a href="#hizmetler">Proje Kurtarma</a></li><li><a href="#fiyatlar">Fiyatlar</a></li></ul></div>
    <div><h4>Kurumsal</h4><ul><li><button data-modal="about">Hakkımızda</button></li><li><a href="#surec">Süreç</a></li><li><a href="#guven">Güven</a></li><li><a href="#iletisim">İletişim</a></li></ul></div>
    <div><h4>Yasal</h4><ul><li><button data-modal="kvkk">KVKK Aydınlatma</button></li><li><button data-modal="gizlilik">Gizlilik Politikası</button></li><li><button data-modal="cerez">Çerez Politikası</button></li><li><button data-modal="mesafeli">Mesafeli Satış</button></li></ul></div>
@@ -440,7 +435,7 @@ window.addEventListener("resize",function(){var o=document.querySelector(".fq.op
 
 /* ---------- MODAL ---------- */
 var ov=document.getElementById("ov"),md=document.getElementById("md"),mb=document.getElementById("mb"),mx=document.getElementById("mx"),prev=null;
-var MAIL="mailto:info@bitir.online";
+var MAIL="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=info%40bitir.online";
 var DISC='Bu kart gerçek bir müşteri vakası değildir; tipik bir satıcı senaryosunun örneğidir. Rakamlar hedeftir, garanti değildir. İlk projeler tamamlandıkça gerçek vaka çalışmalarıyla değiştirilecektir.';
 var CASES=[
  {e:"🧵",t:"Tekstil üreticisi · 180 ürün",m:"Trendyol'da satış yapan küçük bir üretici (varsayımsal)",s:"Mağazada 40 ürün yüklü, 140 ürün Excel'de bekliyor. Başlıklar tutarsız, özellik alanları eksik, bazı kategoriler yanlış seçilmiş.",c:["Ürün verisinin tek şablonda standardize edilmesi","Başlık ve açıklama düzeni, kategori/özellik eşleme","Toplu yükleme ve ret nedenlerinin düzeltilmesi","Aşamalı teslim, her aşamada müşteri onayı"],r:"Eksiksiz veri paketinden itibaren 30 gün içinde 180 ürünün tamamının yayına hazır olması.",f:"19.900 ₺ + KDV (Büyüme paketi)"},
@@ -469,7 +464,7 @@ function caseHTML(k){
  return '<span class="eyebrow">Örnek senaryo '+c.e+'</span><h3 id="mt">'+esc(c.t)+'</h3>'+
  '<h5>Müşteri</h5><p>'+esc(c.m)+'</p><h5>Sorun</h5><p>'+esc(c.s)+'</p><h5>Çözüm</h5><ul>'+c.c.map(function(x){return"<li>"+esc(x)+"</li>"}).join("")+'</ul>'+
  '<h5>Hedeflenen sonuç</h5><p>'+esc(c.r)+'</p><h5>Fiyat</h5><p>'+esc(c.f)+'</p><p class="disc">'+DISC+'</p>'+
- '<a class="btn btn-p" href="'+MAIL+'?subject=%C3%9Ccretsiz%20Denetim%20Talebi">Benzer bir iş için denetim iste →</a>';
+ '<a class="btn btn-p" href="'+MAIL+'&amp;su=%C3%9Ccretsiz%20Denetim%20Talebi">Benzer bir iş için denetim iste →</a>';
 }
 function legalHTML(k){var l=LEGAL[k];return '<h3 id="mt">'+esc(l.t)+'</h3>'+l.h}
 document.addEventListener("click",function(e){
